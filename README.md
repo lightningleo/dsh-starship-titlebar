@@ -2,6 +2,10 @@
 
 **FIT 星舰｜标题栏舰队星图** — a five-agent fleet constellation for DeepSeek Harness, with stateful star orbits, warp comets for delegation / return events, and an expandable holographic fleet map.
 
+![dsh-starship-titlebar — fleet constellation cover](assets/hero.png)
+
+<sub>Concept cover (original illustration for this project, not a live screenshot). Actual colours and motion follow the DSH theme and `prefers-reduced-motion`.</sub>
+
 > English summary: this is a FIT-specific roster preset (`lead`, `calc-draw`, `review`, `translator`, `ppt`). Other teams can install it, but only a matching agent roster lights up all five stars.
 
 把 FIT 团队的五位核心成员做进 **当前会话上方的标题栏**：每个人不再是普通圆点，而是一颗会随协作状态变换轨道的星体；成员之间用星尘虚线连接，委派与回传会触发沿航线飞行的曲速彗星。悬停或键盘聚焦时，标题栏下方展开一张只读的全息舰桥星图。
