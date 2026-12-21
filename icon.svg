@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FIT starship bridge">
+  <defs>
+    <linearGradient id="fitBridgeStar" x1="9" y1="6" x2="27" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8CEFFF"/>
+      <stop offset="0.52" stop-color="#28D5F5"/>
+      <stop offset="1" stop-color="#9A7AFF"/>
+    </linearGradient>
+    <linearGradient id="fitBridgeOrbit" x1="4" y1="20" x2="32" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28D5F5"/>
+      <stop offset="1" stop-color="#9A7AFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M4.6 22.6C7.8 27.3 13.3 29.9 18.9 28.2C24.2 26.6 28 22.2 28.9 16.8" stroke="url(#fitBridgeOrbit)" stroke-width="1.35" stroke-linecap="round" opacity="0.8"/>
+  <path d="M31.4 13.4C28.2 8.7 22.7 6.1 17.1 7.8C11.8 9.4 8 13.8 7.1 19.2" stroke="url(#fitBridgeOrbit)" stroke-width="1.35" stroke-linecap="round" opacity="0.55" stroke-dasharray="1.4 3.2"/>
+  <path d="M18 4.9L20.6 15.4L31.1 18L20.6 20.6L18 31.1L15.4 20.6L4.9 18L15.4 15.4L18 4.9Z" fill="url(#fitBridgeStar)" stroke="#D9FBFF" stroke-width="0.55" stroke-linejoin="round"/>
+  <circle cx="18" cy="18" r="2.05" fill="#06131F" stroke="#D9FBFF" stroke-width="0.65"/>
+  <circle cx="29.5" cy="9.3" r="1.7" fill="#A486FF"/>
+  <circle cx="6.7" cy="24.4" r="1.45" fill="#62F2C4"/>
+  <circle cx="24.4" cy="29.2" r="1.25" fill="#57DFFF"/>
+</svg>
