@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "FIT starship — titlebar status lights",
+    "description": "Turns the five core members — 天枢, 玄工, 明鉴, 通译 and 星幕 — into a starship fleet in the Session header. Star orbits reflect each state, delegation and return events send warp comets along the route, and hovering or focusing expands a holographic fleet map with status, current task and latest interaction. Read-only session telemetry; no standalone page and no business-file writes."
+  }
+}
